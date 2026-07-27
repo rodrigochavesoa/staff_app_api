@@ -19,7 +19,7 @@ COPY . .
 RUN CGO_ENABLED=0 GOOS=linux go build -ldflags="-s -w" -o staff-api ./cmd/api
 
 # Final stage
-FROM alpine:3.21
+FROM alpine:3.24
 
 WORKDIR /app
 
